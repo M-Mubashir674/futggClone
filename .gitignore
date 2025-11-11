@@ -1,0 +1,23 @@
+node_modules
+__pycache__
+
+# Vector database files
+chroma.sqlite3
+
+# Keep environment variables out of version control
+.env
+# Keep Python Environment out of version control
+.venv
+
+FastAPI/app/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+FastAPI/app/__pycache__/
+FastAPI/app/*/__pycache__/
+/node_modules
+/cdk/node_modules
+/dist
+/FastAPI/app/matomo/__pycache__
+FastAPI/venv
